@@ -1,0 +1,51 @@
+model,query,P@5,P@10,AP@10
+tfidf_sklearn,giant robots fighting an alien invasion,0.4,0.6,0.28174603174603174
+tfidf_sklearn,high school students falling in love,0.8,0.4,0.4
+tfidf_sklearn,detective solving a murder mystery,1.0,1.0,1.0
+tfidf_sklearn,ninjas battling for their village,0.4,0.5,0.2863095238095238
+tfidf_sklearn,a magical girl protecting the city,0.6,0.7,0.5175396825396825
+tfidf_sklearn,pirates sailing for treasure,0.4,0.5,0.34285714285714286
+tfidf_sklearn,psychological thriller with a dark twist,1.0,1.0,1.0
+tfidf_sklearn,cooking competition between rival chefs,0.4,0.7,0.3963095238095238
+tfidf_sklearn,post apocalyptic survival against zombies,0.6,0.5,0.3044444444444444
+tfidf_sklearn,sports team training for a championship,1.0,1.0,1.0
+lsa,giant robots fighting an alien invasion,0.8,0.8,0.7254365079365078
+lsa,high school students falling in love,0.6,0.4,0.315
+lsa,detective solving a murder mystery,1.0,1.0,1.0
+lsa,ninjas battling for their village,0.4,0.5,0.24047619047619045
+lsa,a magical girl protecting the city,0.2,0.3,0.10119047619047619
+lsa,pirates sailing for treasure,1.0,0.8,0.788888888888889
+lsa,psychological thriller with a dark twist,1.0,1.0,1.0
+lsa,cooking competition between rival chefs,0.6,0.5,0.2861111111111111
+lsa,post apocalyptic survival against zombies,1.0,0.8,0.7434920634920634
+lsa,sports team training for a championship,1.0,1.0,1.0
+tfidf,giant robots fighting an alien invasion,0.4,0.7,0.3896428571428571
+tfidf,high school students falling in love,0.6,0.6,0.488095238095238
+tfidf,detective solving a murder mystery,1.0,1.0,1.0
+tfidf,ninjas battling for their village,0.2,0.3,0.0919047619047619
+tfidf,a magical girl protecting the city,0.4,0.4,0.2873015873015873
+tfidf,pirates sailing for treasure,0.6,0.8,0.5475396825396825
+tfidf,psychological thriller with a dark twist,1.0,1.0,1.0
+tfidf,cooking competition between rival chefs,0.6,0.7,0.4479761904761904
+tfidf,post apocalyptic survival against zombies,1.0,0.9,0.8521031746031745
+tfidf,sports team training for a championship,1.0,1.0,1.0
+bm25,giant robots fighting an alien invasion,0.6,0.8,0.5142063492063491
+bm25,high school students falling in love,0.8,0.7,0.619047619047619
+bm25,detective solving a murder mystery,1.0,1.0,1.0
+bm25,ninjas battling for their village,0.8,0.6,0.4097619047619048
+bm25,a magical girl protecting the city,0.4,0.4,0.2928571428571428
+bm25,pirates sailing for treasure,0.8,0.7,0.4958730158730159
+bm25,psychological thriller with a dark twist,1.0,1.0,1.0
+bm25,cooking competition between rival chefs,0.4,0.6,0.3263095238095238
+bm25,post apocalyptic survival against zombies,0.8,0.7,0.5577777777777777
+bm25,sports team training for a championship,1.0,1.0,1.0
+bm25f,giant robots fighting an alien invasion,0.6,0.8,0.5142063492063491
+bm25f,high school students falling in love,0.8,0.7,0.5282142857142857
+bm25f,detective solving a murder mystery,1.0,1.0,1.0
+bm25f,ninjas battling for their village,0.8,0.7,0.4708333333333334
+bm25f,a magical girl protecting the city,0.6,0.6,0.4491666666666666
+bm25f,pirates sailing for treasure,0.8,0.7,0.5077777777777779
+bm25f,psychological thriller with a dark twist,1.0,1.0,1.0
+bm25f,cooking competition between rival chefs,0.4,0.7,0.3963095238095238
+bm25f,post apocalyptic survival against zombies,0.8,0.9,0.7571031746031747
+bm25f,sports team training for a championship,1.0,1.0,1.0

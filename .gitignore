@@ -1,0 +1,9 @@
+.venv/
+.brave_data/
+__pycache__/
+*.pyc
+.DS_Store
+*.docx
+!Anime_Search_Engine_Technical_Report.docx
+anime_clean_old.csv
+.vscode/
